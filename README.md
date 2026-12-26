@@ -13,7 +13,7 @@ dictionary sources and turns each word into a collectible card.
 Never put passwords, payment details or private information in a public issue.
 
 WordCard is not affiliated with, sponsored by or endorsed by Apple, the Wikimedia
-Foundation, Datamuse, or any dictionary publisher.
+Foundation, or any dictionary publisher.
 
 Last updated: 26 December 2026.
 

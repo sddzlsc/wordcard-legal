@@ -49,14 +49,13 @@ iPhone and can be viewed on a card's Review sheet.
 
 **Which quiz modes are free?**  
 Flashcards, Meaning Quiz, Daily Review and Spaced Repetition are part of the
-free core. Listening Quiz and Spelling Quiz are planned Pro study modes (see the
-current build's upgrade sheet for what is actually available).
+free core. Listening Quiz and Spelling Quiz are Pro study modes (see the
+current build's upgrade sheet for details).
 
 **What is Pro?**  
 Pro is a one-time, non-consumable purchase handled by Apple. It is **not** a
-subscription. It unlocks the listed optional features (extra study modes,
-unlimited single draws, additional theme packs, advanced stats) without turning
-random draws into a paid currency. If you reinstall or change device, use
+subscription. It unlocks unlimited single draws, every theme pack, Listening
+Quiz and Spelling Quiz without turning random draws into a paid currency. If you reinstall or change device, use
 **Restore Purchases** in Settings → Pro.
 
 **I paid for Pro but it is not showing.**  
@@ -68,11 +67,13 @@ Apple ID password.
 ## Content and attribution
 
 **Where do words and audio come from?**  
-Definitions, pronunciations, examples, etymology and relations come from the
-Open Dictionary API v3 (built from Wiktionary, CC BY-SA 4.0); Free Dictionary API
-is a fallback. Audio files come from Wikimedia Commons and each has its own
-licence and author, shown on the card's source sheet. Datamuse may be used for
-optional related-word lookup when available.
+WordCard's curated starter deck includes a snapshot of dictionary data from
+the Open Dictionary API v3 (built from Wiktionary, CC BY-SA 4.0); Free
+Dictionary API is a fallback for lookups. Many learner-facing definitions,
+Simplified Chinese glosses and example sentences are original editorial
+paraphrases or editorial examples by WordCard. Audio files come from Wikimedia
+Commons and each has its own licence and author, shown on the card's source
+sheet. WordCard does not use the Datamuse API.
 
 **A definition or pronunciation looks wrong.**  
 Open an issue with the word, the card's “Source” link and a description of the

@@ -45,10 +45,9 @@ device:
 
 | Purpose | Service / host | Data sent | Notes |
 |---|---|---|---|
-| Definitions, phonetics, examples, relations, etymology, translations and audio URLs | Open Dictionary API `api.opendictionary.dev`, built from Wiktionary | the English word; standard HTTP request data such as IP address and user agent | No account or API key. Content is CC BY-SA 4.0; audio is served from Wikimedia Commons. |
+| Dictionary entries, phonetics, audio URLs and some definitions | Open Dictionary API `api.opendictionary.dev`, built from Wiktionary | the English word; standard HTTP request data such as IP address and user agent | No account or API key. Dictionary content is CC BY-SA 4.0; audio is served from Wikimedia Commons. |
 | Fallback dictionary lookup | Free Dictionary API `api.dictionaryapi.dev` | the English word; standard request data | Used only if the primary lookup fails. |
 | Audio playback | Wikimedia Commons hosts such as `upload.wikimedia.org` | standard request data | Audio files and their licence/author are returned by the dictionary response. |
-| Optional related-word lookup | Datamuse `api.datamuse.com` | the English word being viewed; standard request data | The feature fails gracefully if unavailable. Datamuse states that an API key will be required from 1 February 2027; WordCard does not embed a key. |
 | Purchase processing and restoration | Apple’s App Store / StoreKit | handled by Apple | We do not receive card numbers, billing details, Apple ID or your name. Apple may provide us aggregate sales reports that do not identify you. |
 
 Those providers may process standard server-log information (for example IP
@@ -56,6 +55,8 @@ address, time, user agent and requested word) under their own policies. We do
 not receive those logs and do not combine them with any other data. The App
 sends no contacts, photos, location, advertising identifiers, analytics events or
 device fingerprints.
+
+The bundled starter deck contains a snapshot of dictionary data. Many learner-facing definitions, Chinese glosses and example sentences are original editorial paraphrases or editorial examples by WordCard; these are stored on the device and do not cause additional network requests. WordCard does not call the Datamuse API.
 
 Please do not use the App if you do not want your device to make these direct
 network requests. Once a card is cached, its content can be read offline.

@@ -3,7 +3,7 @@
 Last updated: 26 December 2026
 
 WordCard is not affiliated with, sponsored by or endorsed by the Wikimedia
-Foundation, Datamuse, Apple or any dictionary publisher. Names and marks belong
+Foundation, Apple or any dictionary publisher. Names and marks belong
 to their respective owners and are used only to identify the source of content
 or the platform.
 
@@ -17,13 +17,15 @@ kaikki.org. Its dictionary content is licensed under
 **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**:
 <https://creativecommons.org/licenses/by-sa/4.0/>.
 
-Each dictionary response carries its licence and source URLs. WordCard stores and
-shows the word's Wiktionary source URL and credits “Wiktionary via Open
-Dictionary API” on each card's source sheet and in Settings → Data & licences.
-If WordCard adapts or redistributes dictionary content, that adapted dictionary
-content is offered under CC BY-SA 4.0. The App's original interface, code,
-mascots and editorial examples are not derived from Wiktionary and remain the
-publisher's work. “Wiktionary” and “Wikimedia” are trademarks of the Wikimedia
+The bundled starter deck is a curated snapshot of this data. Parts of speech,
+phonetics, audio, relation data and some definitions are drawn from the source
+and remain under CC BY-SA 4.0. Many learner-facing definitions, Chinese glosses
+and example sentences have been paraphrased or written by WordCard's editors;
+those editorial contributions are the publisher's own work and are not
+authored by Wiktionary. Each card keeps the word's Wiktionary source URL and
+credits “Wiktionary via Open Dictionary API”; its source sheet shows that
+attribution. The App's original interface, code, mascots and editorial
+contributions are not derived from Wiktionary and remain the publisher's work. “Wiktionary” and “Wikimedia” are trademarks of the Wikimedia
 Foundation; their use here is descriptive only.
 
 WordCard does not call the API when the user is not opening or drawing a word.
@@ -48,24 +50,15 @@ free dictionary service built from Wiktionary, CC BY-SA 4.0. The same
 attribution and source-link principles apply. Free Dictionary API is not used
 for every draw and is never the only source for etymology or translation.
 
-## Datamuse (optional, on demand)
-
-The optional “related words” lookup uses the **Datamuse API**
-(<https://www.datamuse.com/api/>). Datamuse requests acknowledgment in
-documentation. It is not on the core data path and the App degrades gracefully
-when it is unavailable. Datamuse's published terms say the API is free for up to
-100,000 requests/day and that an API key will be required for all requests from
-1 February 2027; WordCard embeds no key and makes no guarantee about Datamuse
-availability after that date.
-
 ## Editorial word pool and examples
 
-The candidate word list (themes, local difficulty, local frequency rank) and
-short learner examples marked “Editorial example” are original editorial work
-by the publisher. They are not copied from a proprietary exam list and should
-not be treated as official IELTS/TOEFL/GRE membership. Chinese glosses may come
-from the dictionary's translation data or be original editorial glosses; the
-card source sheet identifies the source.
+The candidate word list (themes, local difficulty, local frequency rank),
+many learner meanings, Simplified Chinese glosses and short learner examples
+are original editorial paraphrases or editorial work by the publisher. They
+are not copied from a proprietary exam list and should not be treated as
+official IELTS/TOEFL/GRE membership. Where a card visibly shows an editorial
+definition or gloss, that wording is WordCard's own; the source link still
+refers to the underlying Wiktionary entry for the word.
 
 ## Fonts
 
@@ -78,14 +71,14 @@ Bundled typefaces are distributed under the **SIL Open Font License 1.1**
 - **DM Sans** — Colophon Foundry / The DM Sans Project Authors
 - **IBM Plex Mono** — IBM Corp. / The IBM Plex Project Authors
 
-The full OFL text is available at <https://openfontlicense.org/open-font-license-official-text/>
-and will be bundled with the App's font files. Font names are used only to
+The full OFL text is available at <https://openfontlicense.org/open-font-license-official-text/>.
+The typefaces are bundled with the App under OFL 1.1. Font names are used only to
 identify the typefaces.
 
 ## Apple frameworks and platform
 
 WordCard is built with Apple's SwiftUI, SwiftData, StoreKit 2, AVPlayer,
-URLSession and Translation/Foundation frameworks under Apple's SDK agreements.
+URLSession and Foundation frameworks under Apple's SDK agreements.
 Apple, iPhone, App Store and StoreKit are trademarks of Apple Inc.
 
 ## Reporting a problem
